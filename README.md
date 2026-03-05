@@ -3,25 +3,6 @@
 커맨드라인 환경에서 보기 쉽도록 포맷을 커스터마이징을 하였다.
 베이스 로그 플랫폼을 sirupsen/logrus 이다.
 
-## Configuration:
-
-```go
-type Formatter struct {
-	// TimestampFormat - 시간 프린트 포맷
-	TimestampFormat string
-
-	// ShowFullLevel - show a full level [WARNING] instead of [WARN]
-	ShowFullLevel bool
-	// NoUppercaseLevel - no upper case for level value
-	NoUppercaseLevel bool
-
-	// ShowFields
-	ShowFields bool
-	// NoFieldsSpace
-	NoFieldsSpace bool
-}
-```
-
 ## Usage
 
 이 모듈을 사용하기 위해서는 다음 과정이 필요하다.
