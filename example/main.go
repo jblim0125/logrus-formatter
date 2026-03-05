@@ -3,16 +3,16 @@ package main
 import (
 	"fmt"
 
-	formatter "github.com/mobigen/gologger"
+	formatter "github.com/jblim0125/logrus-formatter"
 	"github.com/sirupsen/logrus"
 )
 
 func main() {
-	fmt.Print("\n--- mobigen-formatter ---\n\n")
+	fmt.Print("\n--- logrus-formatter ---\n\n")
 	printDemo(&formatter.Formatter{
 		TimestampFormat: "2006-01-02 15:04:05.000",
 		ShowFields:      true,
-	}, "mobigen-formatter")
+	}, "logrus-formatter")
 
 	fmt.Print("\n--- default logrus formatter ---\n\n")
 	printDemo(nil, "default logrus formatter")

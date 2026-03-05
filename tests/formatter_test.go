@@ -6,7 +6,7 @@ import (
 	"regexp"
 	"testing"
 
-	formatter "github.com/mobigen/gologger"
+	formatter "github.com/jblim0125/logrus-formatter"
 	"github.com/sirupsen/logrus"
 )
 
@@ -122,7 +122,8 @@ func TestFormatter_Format_with_report_caller(t *testing.T) {
 		t.Errorf("Cannot read log output: %v", err)
 	}
 
-	expectedRegExp := "- \\[DEBU\\] \\[.+\\.go.+:.+[0-9]+\\] test1\n$"
+	// 포맷터가 파일명을 16자로 자르므로 .go 또는 .g 로 끝날 수 있음
+	expectedRegExp := "- \\[DEBU\\] \\[.+\\.g[o]?.*:.*[0-9]+\\] test1\n$"
 	match, err := regexp.MatchString(
 		expectedRegExp,
 		line,

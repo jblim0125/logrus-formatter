@@ -1,9 +1,7 @@
-module github.com/mobigen/gologger
+module github.com/jblim0125/logrus-formatter
 
-go 1.14
+go 1.26
 
-require (
-	github.com/antonfisher/nested-logrus-formatter v1.3.1
-	github.com/sirupsen/logrus v1.8.1
-	golang.org/x/sys v0.0.0-20210630005230-0f9fa26af87c // indirect
-)
+require github.com/sirupsen/logrus v1.9.4
+
+require golang.org/x/sys v0.41.0 // indirect

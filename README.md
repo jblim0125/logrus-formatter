@@ -1,13 +1,13 @@
-# Formatter : mobigen/gologger
+# Formatter : jblim0125/logrus-formatter
 
-커맨드라인 환경에서 보기 쉽도록 포맷을 커스터마이징을 하였다.  
-베이스 로그 플랫폼을 sirupsen/logrus 이다.  
+커맨드라인 환경에서 보기 쉽도록 포맷을 커스터마이징을 하였다.
+베이스 로그 플랫폼을 sirupsen/logrus 이다.
 
 ## Configuration:
 
 ```go
 type Formatter struct {
-	// TimestampFormat - 시간 프린트 포맷 
+	// TimestampFormat - 시간 프린트 포맷
 	TimestampFormat string
 
 	// ShowFullLevel - show a full level [WARNING] instead of [WARN]
@@ -24,16 +24,18 @@ type Formatter struct {
 
 ## Usage
 
-이 모듈을 사용하기 위해서는 다음 과정이 필요하다.  
+이 모듈을 사용하기 위해서는 다음 과정이 필요하다.
 참고 : [golang private repository link!](https://mingrammer.com/go-modules-private-repo)
+
 ```bash
-$ GOPRIVATE=github.com/mobigen go get -v github.com/mobigen/gologger
+$ go get -v github.com/jblim0125/logrus-formatter
 ```
 
-소스 코드  
+소스 코드
+
 ```go
 import (
-	formatter "github.com/mobigen/gologger"
+	formatter "github.com/jblim0125/logrus-formatter"
 	"github.com/sirupsen/logrus"
 )
 
@@ -53,4 +55,3 @@ log.WithField("component", "rest").Warn("warn message")
 ```
 
 See more examples in the [tests](./tests/formatter_test.go) file.
-
